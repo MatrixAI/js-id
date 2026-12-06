@@ -49,9 +49,7 @@ let
   lintCheck = lint.mkCheck {
     src = npmLibrary.src;
     name = "id-lint";
-    npmDependencies = npmLibrary.npmDependencies // {
-      inherit nodejs;
-    };
+    setup = npmLibrary.setupDependencies;
   };
   browserBundle = import ./browser/bundle.nix {
     inherit pkgs nodejs;
