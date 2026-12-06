@@ -267,11 +267,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796527652,
-        "narHash": "sha256-W+vutKqESGTOmNUzMc6892Srx+whZVn3mhDcsUs9Nbg=",
+        "lastModified": 1796533089,
+        "narHash": "sha256-7m6jn35d/sdT6bXt7I4SwrR1NFgIDApi1fI+Z2+vQ4g=",
         "owner": "MatrixAI",
         "repo": "nixpkgs-matrixai",
-        "rev": "c46604f614c487b6cd16f576c10b7644079346b3",
+        "rev": "118a41a5d1fa83afd9e6dcc6c172460b6542d004",
         "type": "github"
       },
       "original": {
